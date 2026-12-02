@@ -8,17 +8,17 @@
 ---
 
 ## 👥 Integrantes del Grupo
--
--
--
--
--
+- Josue Jimenez
+- Juan Cordova
+- Jesús Solorzano
+- Ethan Guevara
+- John Cabrera
 
 ---
 
 ## 📝 Descripción del Proyecto
 
-
+Análisis e influencia de los videojuegos en los jovenes.
 ---
 
 ## ⚙️ Instrucciones de Instalación y Ejecución
